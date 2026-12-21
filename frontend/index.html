@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 聊天助手</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="chat-header">
+      <div class="logo">
+        <span class="logo-dot"></span>
+        <h1>AI 聊天助手</h1>
+      </div>
+      <div class="header-actions">
+        <span class="status"><i class="status-dot"></i>连接中…</span>
+        <button id="clearBtn" class="btn-ghost" title="清空对话">清空</button>
+      </div>
+    </header>
+
+    <main id="chatArea" class="chat-area">
+      <div class="welcome">
+        <div class="welcome-avatar">🤖</div>
+        <h2>你好，我是你的 AI 助手</h2>
+        <p>基于 GLM，有什么可以帮你的吗？</p>
+      </div>
+    </main>
+
+    <footer class="chat-input">
+      <textarea id="input" rows="1" placeholder="输入消息，Enter 发送，Shift+Enter 换行"></textarea>
+      <button id="sendBtn" class="btn-send">发送</button>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
